@@ -54,7 +54,7 @@ Run the model from the repository root:
 ```bash
 python train_ntgl_cda.py \
   --matrix /path/to/association_matrix.csv \
-  --output results/ntgl_cda \
+  --output results/ntgl_cda 
  
 CUDA is used automatically when available. Add `--cpu` to run on CPU.
 
