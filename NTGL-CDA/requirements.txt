@@ -1,0 +1,6 @@
+# Core dependencies for NTGL-CDA
+# Tested environment: Python 3.8, PyTorch 1.13.1+cu117 (CUDA 11.7)
+
+numpy==1.23.5
+scikit-learn==1.2.2
+torch==1.13.1
