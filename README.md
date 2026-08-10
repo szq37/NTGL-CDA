@@ -1,2 +1,2 @@
 # NTGL-CDA
-NTGL-CDA: circRNA–disease association prediction using neural tensor interaction and global low-rank modeling with only known associations.
+NTGL-CDA: circRNA–Disease Association Prediction Using Only Known Associations via Neural Tensor Interaction and Global Low-Rank Modeling
