@@ -1,5 +1,4 @@
-NTGL-CDA
-Official implementation of NTGL-CDA: Joint Modeling of Relational Interactions and Global Low-Rank Structure for circRNA–Disease Association Prediction.
+NTGL-CDA: Joint Modeling of Relational Interactions and Global Low-Rank Structure for circRNA–Disease Association Prediction.
 
 NTGL-CDA is a circRNA–disease association prediction framework that uses only known circRNA–disease associations as input and jointly models relational interactions and global low-rank structure. It does not require circRNA sequences, disease semantic information, functional similarities, or other external biological information.
 
