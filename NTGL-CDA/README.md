@@ -1,20 +1,20 @@
 NTGL-CDA
+Official implementation of NTGL-CDA: Joint Modeling of Relational Interactions and Global Low-Rank Structure for circRNA–Disease Association Prediction.
 
-Official implementation of NTGL-CDA, a circRNA–disease association prediction framework using neural tensor interaction and global low-rank modeling.
-
-NTGL-CDA uses only known circRNA–disease associations as input. It does not require circRNA sequences, disease semantic information, functional similarities, or other external biological features.
+NTGL-CDA is a circRNA–disease association prediction framework that uses only known circRNA–disease associations as input and jointly models relational interactions and global low-rank structure. It does not require circRNA sequences, disease semantic information, functional similarities, or other external biological information.
 
 一、Overview
 
-NTGL-CDA contains two complementary modeling branches:
+NTGL-CDA consists of two complementary modeling branches:
 
-- RRIM (Relational Representation and Interaction Modeling)
-  Uses association-constrained bidirectional attention (ACBA) to propagate information only along visible training associations, followed by neural tensor interaction (NTI) to model candidate circRNA–disease pairs.
+RRIM (Relational Representation and Interaction Modeling)
+  Performs association-constrained bidirectional information propagation through ACBA (Association-Constrained Bidirectional Attention), where information is propagated only along visible training associations. Based on the resulting relation-enhanced representations, NTI (Neural Tensor Interaction) models candidate circRNA–disease pairs through multichannel bilinear interactions.
 
-- GLM (Global Low-Rank Modeling)  
-  Learns matrix-level latent structure from the training association matrix using SVD-initialized trainable low-rank factors.
+GLM (Global Low-Rank Modeling)
+  Captures matrix-level global low-rank structure from the current training association matrix using trainable low-rank factors initialized by truncated singular value decomposition (SVD).
 
-The outputs of the two branches are combined through bounded score fusion to obtain the final prediction.
+The predictions from RRIM and GLM are integrated through bounded score fusion, enabling relational interaction information and global low-rank structural information to complement each other while controlling their relative contributions.
+
 
 二、Data
 
